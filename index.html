@@ -1,1 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>植物園来場者カウンター</title>
+     <link rel="stylesheet" href="style.css">
+</head>
 
+<body>
+    
+<!--最初の画面-->
+<div id="startScreen" class="screen">
+    <h1>植物園来場者カウンター</h1>
+    <p>画面をタップして次の画面へ</p>
+</div>
+
+<!--入園方法選択画面-->
+<div id="methodScreen" class="screen hidden">
+
+    <h2>入園方法を選択</h2>
+    <div class="buttonArea"></div>
+        <button onclick="selectMethod('現金')">現金💴</button>
+        <button onclick="selectMethod('クレジットカード')">クレジット💳</button>
+        <button onclick="selectMethod('電子マネー')">電子マネー📱</button>
+        <button onclick="selectMethod('回数券')">回数券🎫</button>
+        <button onclick="selectMethod('団体')">団体👥</button>
+        <button onclick="selectMethod('じゃらん')">じゃらん</button>
+    </div>
+</div>
+
+<div id="countScreen" class="screen hidden">
+    
+    <h2 id="methodTitle"></h2>
+
+    <div id="count">0</div>
+
+    <button onclick="changeCount(1)">+</button>
+    <button onclick="changeCount(-1)">-</button>
+    <br>
+
+    <button onclick="backTomethod()">戻る</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
+
+
+
+<!-- python3 -m http.server 8080-->
