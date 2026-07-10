@@ -1,0 +1,45 @@
+body {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.screen {
+    margin-top: 100px;
+}
+
+.hidden {
+    display: none;
+}
+
+button {
+    width: 220px;
+    height: 80px;
+    font-size: 24px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+
+#count {
+    font-size: 100px;
+    margin: 40px;
+}
+
+.buttonArea {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 200px 200px;
+    gap: 20px;
+}
+
+.buttonArea button {
+    width: 200px;
+    height: 80px;
+    margin: 0;
+    font-size: 22px;
+    
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
